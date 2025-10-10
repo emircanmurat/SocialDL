@@ -1,0 +1,3 @@
+# Always use the latest version of yt-dlp for best compatibility
+# Update regularly with: pip install --upgrade yt-dlp
+yt-dlp>=2025.9.26
