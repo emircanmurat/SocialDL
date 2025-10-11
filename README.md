@@ -1,16 +1,16 @@
-# SocialDL
+# SocialDL 📥
 
 A simple and user-friendly command-line tool to download videos and audio from YouTube and other supported platforms using yt-dlp.
 
-## Features
+## ✨ Features
 
 - 🎥 Download videos in best quality
 - 🎯 Choose specific video resolution
 - 🎵 Extract audio only (MP3 format)
 - 📁 Automatically saves to Downloads folder
-- ✨ Clean and intuitive interface
+- 🚀 Clean and intuitive interface
 
-## Prerequisites
+## 📋 Prerequisites
 
 - Python 3.7 or higher
 - FFmpeg (required for audio extraction and video merging)
@@ -38,7 +38,7 @@ sudo apt update && sudo apt install ffmpeg
 # For other distributions, use your package manager or visit: https://ffmpeg.org/download.html
 ```
 
-## Installation
+## 🚀 Installation
 
 1. Clone this repository:
 ```bash
@@ -51,7 +51,7 @@ cd SocialDL
 pip install -r requirements.txt
 ```
 
-## Usage
+## 💻 Usage
 
 Run the script:
 ```bash
@@ -81,7 +81,7 @@ Downloading best quality video…
 Download completed ✅
 ```
 
-## Supported Platforms
+## 🌐 Supported Platforms
 
 This tool supports all platforms compatible with yt-dlp, including:
 - YouTube
@@ -92,13 +92,13 @@ This tool supports all platforms compatible with yt-dlp, including:
 - Instagram
 - And [many more](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md)
 
-## Output Location
+## 📂 Output Location
 
 All downloaded files are saved to your default Downloads folder:
 - **Windows**: `C:\Users\YourUsername\Downloads`
 - **macOS/Linux**: `~/Downloads`
 
-## Troubleshooting
+## 🔧 Troubleshooting
 
 **"FFmpeg not found" error:**
 - Make sure FFmpeg is installed and added to your system PATH
@@ -111,21 +111,21 @@ All downloaded files are saved to your default Downloads folder:
 **Import error:**
 - Ensure all dependencies are installed: `pip install -r requirements.txt`
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome! Feel free to:
 - Report bugs
 - Suggest new features
 - Submit pull requests
 
-## License
+## 📜 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 This tool is for personal use only. Please respect copyright laws and the terms of service of the platforms you download from. Only download content you have the right to access.
 
-## Acknowledgments
+## 🙏 Acknowledgments
 
 Built with [yt-dlp](https://github.com/yt-dlp/yt-dlp) - A youtube-dl fork with additional features and fixes.
