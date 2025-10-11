@@ -1,4 +1,4 @@
-# SocilDL
+# SocialDL
 
 A simple and user-friendly command-line tool to download videos and audio from YouTube and other supported platforms using yt-dlp.
 
@@ -42,8 +42,8 @@ sudo apt update && sudo apt install ffmpeg
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/emircanmurat/SocilDL.git
-cd SocilDL
+git clone https://github.com/emircanmurat/SocialDL.git
+cd SocialDL
 ```
 
 2. Install required Python packages:
